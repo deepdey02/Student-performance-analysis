@@ -1,0 +1,21 @@
+requirements.txt
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+seaborn==0.13.2
+scipy==1.14.1
+scikit-learn==1.5.2
+
+🔎 Explanation of Dependencies
+
+numpy – for numerical operations, mean, median, variance, etc.
+
+pandas – for handling the Student_Performance.csv dataset.
+
+matplotlib – used for plotting (histograms, pie charts, box plots).
+
+seaborn – advanced statistical visualization (countplot, histplot, boxplot, etc.).
+
+scipy – statistical functions like mode, skew, kurtosis, shapiro test.
+
+scikit-learn – machine learning (train-test split, Linear Regression model).
